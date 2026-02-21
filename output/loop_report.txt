@@ -1,0 +1,40 @@
+================================================================================
+z/OS BINARY REVERSE ENGINEERING REPORT
+================================================================================
+
+Generated: 2026-02-21T23:58:24.199130
+
+MODULE INFORMATION
+----------------------------------------
+Name: loop
+Format: unknown
+Entry Point: Unknown
+
+DISASSEMBLY STATISTICS
+----------------------------------------
+Instructions decoded: 8
+Bytes decoded: 28
+Unknown bytes: 0
+Decode rate: 100.0%
+Branch instructions: 3
+Call instructions: 1
+Return instructions: 1
+
+CONTROL FLOW ANALYSIS
+----------------------------------------
+Basic blocks: 3
+Procedures detected: 1
+Unresolved branches: 3
+
+Detected Procedures:
+  - ENTRY_00000000 @ 0x00000000 (confidence: high, method: entry_point)
+
+TOP INSTRUCTION MNEMONICS
+----------------------------------------
+  LA         :     2 occurrences
+  BALR       :     1 occurrences
+  STM        :     1 occurrences
+  A          :     1 occurrences
+  BCT        :     1 occurrences
+  LM         :     1 occurrences
+  BCR        :     1 occurrences
